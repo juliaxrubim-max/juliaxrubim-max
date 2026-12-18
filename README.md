@@ -52,7 +52,3 @@ Uso IA no dia a dia de análise e desenvolvimento, e declaro isso nos repositór
 ## Como eu trabalho
 
 Antes de abrir o editor, entendo o problema e quem vai usar a resposta. Depois documento as regras de negócio, valido os dados e só então construo. Os projetos acima seguem essa linha: cada um tem uma seção de limitações, e eu escrevo o que é do trabalho real e o que é evolução da demonstração.
-
-## Contato
-
-Se você tem uma pergunta que ainda não virou análise, [me escreve](mailto:juliaxrubim@gmail.com).
